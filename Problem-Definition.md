@@ -18,3 +18,17 @@
 |11| How would you like to overcome the problem from stinky smell of trash?| Some sort of Air freshener would do, as it should smell good when the can opens|    | Yes|    |
 |12|What other functions would you prefer?| well I want the waste segregation system |     |Yes|      |
 |13|How many compartments would you prefer to saperate?| 3 Compartments|    |     |Yes|
+
+
+
+### List of Objectives
+
+|Sl No.| List of Objectives|
+|------|------|
+|1| It should be Battery operated|
+|2| It should be Movable|
+|3| Made of Plastic|
+|4| Cuboidal in shape|
+|5| As light as possible|
+
+### Problem Definition 1
