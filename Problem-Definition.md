@@ -56,7 +56,7 @@ Designing a portable semi Automatic Trash can that is operated by battery, It sh
 |Sl. No.| List of Functions|
 |-----|-------|
 |1| Alert the user ,when the can is above to be filled|
-|2| Some sort of air freshener must be placed as when the can opens it should smell good|
+|2| Some sort of air freshener must be sprayed when the can opens.|
 |3| Move as controlled by the user|
 
 
