@@ -35,3 +35,9 @@ Table of all identified functions
 
 |Sl No.| Functions | Mean 1 | Mean 2 | Mean 3 | Mean 4|
 |----|------|-------|----------|--------|----------|
+| 1 | Sensor | Ultrasonic sensor  ![Ultrasonic](https://5.imimg.com/data5/SL/IT/HO/SELLER-4282463/ultrasonic-sensor-hc-sr04-500x500.jpg)| Infrared sensor ![infrared](https://robu.in/wp-content/uploads/2020/05/robu-3-768x768-1.jpg)   | Proximity sensor ![proximity](https://5.imimg.com/data5/IG/SP/RN/SELLER-10376421/proximity-sensor-500x500.jpg) | Sound sensor ![sound](https://robu.in/wp-content/uploads/2017/09/416GBhRx3XL_large.jpg)|
+| 2 | Indication | LED ![led](https://cdn.sparkfun.com//assets/parts/3/1/9/9/09469-1.jpg)| Speaker ![speaker](https://content.instructables.com/ORIG/FOQ/26PW/IV0BI2SV/FOQ26PWIV0BI2SV.jpg?auto=webp&fit=bounds&frame=1&height=1024&width=1024auto=webp&frame=1&height=150) | Buzzer ![buzzer](https://cpimg.tistatic.com/00322685/b/1/Electronic-Indicator-Buzzer-w300.jpg)| Send message to user via Wi-Fi ![wifi](https://e7.pngegg.com/pngimages/320/262/png-clipart-wi-fi-symbol-hotspot-wifi-symbol-text-logo.png)|
+| 3 | Spraying |------|--------|--------|---------|
+| 4 | Movement | DC motor | BO motor |-----|-------|
+| 5 | Open/Close | Servo motor | Stepper motor | DC motor |-----|
+| 6 | Controlling | Bluetooth | Radio controlled | Remote controlled|
