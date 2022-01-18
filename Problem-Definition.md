@@ -13,8 +13,7 @@
 |6| Should it be fixed or Movable?| It should be Portable| Yes|   |    |
 |7| What should be the weight of the product?|Less than 1kg|   |     |Yes|
 |8| do you want to be alerted when the can is full?| Yes |    |Yes|    |
-|9| Do you want room freshener?| Yes|    | Yes|    |
-|10|What other functions would you need?| well I want to control the movement of the trash can |   |Yes |    |
+|9|What other functions would you need?| well I want to control the movement of the trash can |   |Yes |    |
 
 
 ### List of Objectives
@@ -52,11 +51,10 @@ Designing a portable Automatic Trash can that is operated by battery. The Dimens
 |Sl. No.| List of Functions|
 |-----|-------|
 |1| Alert the user ,when the can is above to be filled|
-|2| Some sort of air freshener must be sprayed when the can opens.|
-|3| Move as controlled by the user|
+|2| Move as controlled by the user|
 
 
 ### Problem Definition 3
 
-Designing a portable Automatic Trash can that is operated by battery. The Dimensions of the product should not exceed 1.5ft x 1.5ft x 3ft, Capacity should be around 160litres, The weight of system should be less than 1kg. The product should be ready within 3 months , and the budget of the model should not exceed Rs5,000. It must sense the waste and open the lid, it must release air freshening agent when the can opens, sense the level of trash can , then alert the user when the can is full.
+Designing a portable Automatic Trash can that is operated by battery. The Dimensions of the product should not exceed 1.5ft x 1.5ft x 3ft, Capacity should be around 160litres, The weight of system should be less than 1kg. The product should be ready within 3 months , and the budget of the model should not exceed Rs5,000. It must sense the waste and open the lid, it must sense the level of trash can , then alert the user when the can is full.
 
